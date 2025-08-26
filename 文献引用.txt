@@ -1,0 +1,201 @@
+[1] F. L. B. Toral, G. R. D. O. Menezes, L. O. C. da Silva, L. M. Nieto, 
+M. D. de Souza, and R. A. D. A. Torres, ‘‘Benchmarking in a beef cattle 
+breeding program: Lessons from the best breeders,’’ J. Animal Breeding 
+Genet., vol. 140, no. 3, pp. 287–294, May 2023. 
+[2] A. C. Arslan, M. Akar, and F. Alagöz, ‘‘3D cow identification in cat
+tle farms,’’ in Proc. 22nd Signal Process. Commun. Appl. Conf. (SIU), 
+Apr. 2014, pp. 1347–1350. 
+[3] I. Halachmi and M. Guarino, ‘‘Editorial: Precision livestock farming: A 
+‘per animal’ approach using advanced monitoring technologies,’’ Animal, 
+vol. 10, no. 9, pp. 1482–1483, 2016. 
+[4] D. J. He, D. Liu, and K. X. Zhao, ‘‘Review of perceiving animal infor
+mation and behavior in precision livestock farming,’’ Trans. Chin. Soc. 
+Agricult. Machinery, vol. 47, no. 5, pp. 231–244, 2016. 
+[5] N. Hammouda, M. Mahfoudh, and M. Cherif, ‘‘Semantic annotation of 
+videos based on mask RCNN for a study of animal behavior,’’ in Proc. 
+KSEM, Aug. 2022, pp. 391–402. 
+[6] W. R. E. Andi, M. Paulus, and A. M. N. Joanna, ‘‘Snapshot-based human 
+action recognition using open pose and deep learning,’’ IAENG Int. J. 
+Comput. Sci., vol. 48, no. 4, pp. 862–867, 2021. 
+[7] S. Woo, J. Park, J. Y. Lee, and I. S. Kweon, ‘‘CBAM: Convolutional block 
+attention module,’’ in Proc. Eur. Conf. Comput. Vis. (ECCV), Sep. 2018, 
+pp. 3–19. 
+[8] F. Romero-Ferrero, F. J. H. Heras, D. Rance, and G. G. de Polavieja, 
+‘‘A study of transfer of information in animal collectives using deep 
+learning tools,’’ Phil. Trans. Roy. Soc. B, Biol. Sci., vol. 378, no. 1874, 
+Apr. 2023, Art. no. 20220073. 
+[9] C. Bahlo, P. Dahlhaus, H. Thompson, and M. Trotter, ‘‘The role of interop
+erable data standards in precision livestock farming in extensive livestock 
+systems: A review,’’ Comput. Electron. Agricult., vol. 156, pp. 459–466, 
+Jan. 2019. 
+[10] A. I. Awad, ‘‘From classical methods to animal biometrics: A review on 
+cattle identification and tracking,’’ Comput. Electron. Agricult., vol. 123, 
+pp. 423–435, Apr. 2016. 
+[11] C. P. Rusk, C. R. Blomeke, M. A. Balschweid, S. J. Elliot, and D. Baker, 
+‘‘An evaluation of retinal imaging technology for 4-H beef and sheep 
+identification,’’ J. Extension, vol. 44, no. 5, pp. 1–33, 2006. 
+[12] A. M. Johnston and D. S. Edwards, ‘‘Welfare implications of identification 
+of cattle by ear tags,’’ Veterinary Rec., vol. 138, no. 25, pp. 612–614, 
+Jun. 1996. 
+[13] F. Mariottini, L. Giuliotti, M. Gracci, M. N. Benvenuti, F. Salari, L. 
+Arzilli, M. Martini, C. Roncoroni, and G. Brajon, ‘‘The ClassyFarm system 
+in tuscan beef cattle farms and the association between animal welfare 
+level and productive performance,’’ Animals, vol. 12, no. 15, p. 1924, 
+Jul. 2022. 
+[14] Z. Wang, Z. Fu, W. Chen, and J. Hu, ‘‘A RFID-based traceability system for 
+cattle breeding in China,’’ in Proc. Int. Conf. Comput. Appl. Syst. Modeling 
+(ICCASM), vol. 2, Oct. 2010, pp. V2-567–V2-571. 
+[15] M. H. Ariff, I. Ismarani, and N. Shamsuddin, ‘‘RFID based systematic 
+livestock health management system,’’ in Proc. IEEE Conf. Syst., Process 
+Control (ICSPC), Dec. 2014, pp. 111–116. 
+[16] Q. Zhu, J. Ren, D. Barclay, S. McCormack, and W. Thomson, ‘‘Automatic 
+animal detection from Kinect sensed images for livestock monitoring and 
+assessment,’’ in Proc. IEEE Int. Conf. Comput. Inf. Technol.; Ubiquitous 
+Comput. Commun., Dependable, Autonomic Secure Comput.; Pervasive 
+Intell. Comput., Oct. 2015, pp. 1154–1157.
+[17] S. Yajuvendra, S. S. Lathwal, N. Rajput, T. V. Raja, A. K. Gupta, 
+T. K. Mohanty, A. P. Ruhil, A. K. Chakravarty, P. C. Sharma, V. Sharma, 
+and G. Chandra, ‘‘Effective and accurate discrimination of individual dairy 
+cattle through acoustic sensing,’’ Appl. Animal Behaviour Sci., vol. 146, 
+nos. 1–4, pp. 11–18, Jun. 2013. 
+[18] H. Hu, B. Dai, W. Shen, X. Wei, J. Sun, R. Li, and Y. Zhang, ‘‘Cow iden
+tification based on fusion of deep parts features,’’ Biosyst. Eng., vol. 192, 
+pp. 245–256, Apr. 2020. 
+[19] S.-S. Guo, K.-H. Lee, L. Chang, C.-D. Tseng, S.-J. Sie, G.-Z. Lin, 
+J.-Y. Chen, Y.-H. Yeh, Y.-J. Huang, and T.-F. Lee, ‘‘Development of an 
+automated body temperature detection platform for face recognition in 
+cattle with YOLO V3-tiny deep learning and infrared thermal imaging,’’ 
+Appl. Sci., vol. 12, no. 8, p. 4036, Apr. 2022. 
+[20] Z. Yu, Y. Liu, S. Yu, R. Wang, Z. Song, Y. Yan, F. Li, Z. Wang, and F. Tian, 
+‘‘Automatic detection method of dairy cow feeding behaviour based on 
+YOLO improved model and edge computing,’’ Sensors, vol. 22, no. 9, 
+p. 3271, Apr. 2022. 
+[21] W. Shen, H. Hu, B. Dai, X. Wei, J. Sun, L. Jiang, and Y. Sun, ‘‘Individual 
+identification of dairy cows based on convolutional neural networks,’’ 
+Multimedia Tools Appl., vol. 79, nos. 21–22, pp. 14711–14724, Jun. 2020. 
+[22] A. Shojaeipour, G. Falzon, P. Kwan, N. Hadavi, F. C. Cowley, and D. Paul, 
+‘‘Automated muzzle detection and biometric identification via few-shot 
+deep transfer learning of mixed breed cattle,’’ Agronomy, vol. 11, no. 11, 
+p. 2365, Nov. 2021. 
+[23] Y. Kawagoe, T. T. Zin, and I. Kobayashi, ‘‘Individual identification of cow 
+using image processing techniques,’’ in Proc. IEEE 4th Global Conf. Life 
+Sci. Technol. (LifeTech), Mar. 2022, pp. 570–571. 
+[24] S. M. Noe, T. T. Zin, P. Tin, and I. Kobayashi, ‘‘Comparing state-of-the-art 
+deep learning algorithms for the automated detection and tracking of black 
+cattle,’’ Sensors, vol. 23, no. 1, p. 532, Jan. 2023. 
+[25] P. Tassinari, M. Bovo, S. Benni, S. Franzoni, M. Poggi, L. M. E. Mammi, 
+S. Mattoccia, L. Di Stefano, F. Bonora, A. Barbaresi, E. Santolini, and 
+D. Torreggiani, ‘‘A computer vision approach based on deep learning for 
+the detection of dairy cows in free stall barn,’’ Comput. Electron. Agricult., 
+vol. 182, Mar. 2021, Art. no. 106030. 
+[26] A. Yilmaz, G. N. Uzun, M. Z. Gürbüz, and O. Kivrak, ‘‘Detection and 
+breed classification of cattle using YOLO v4 algorithm,’’ in Proc. Int. Conf. 
+Innov. Intell. Syst. Appl. (INISTA), Aug. 2021, pp. 1–4. 
+[27] X. Kang, S. Li, Q. Li, and G. Liu, ‘‘Dimension-reduced spatiotemporal net
+work for lameness detection in dairy cows,’’ Comput. Electron. Agricult., 
+vol. 197, Jun. 2022, Art. no. 106922. 
+[28] H. Gupta, P. Jindal, O. P. Verma, R. K. Arya, A. A. Ateya, N. F. Soliman, 
+and V. Mohan, ‘‘Computer vision-based approach for automatic detection 
+of dairy cow breed,’’ Electronics, vol. 11, no. 22, p. 3791, Nov. 2022. 
+[29] T. Petso, R. S. Jamisola, D. Mpoeleng, and W. Mmereki, ‘‘Individual 
+animal and herd identification using custom YOLO V3 and V4 with images 
+taken from a UAV camera at different altitudes,’’ in Proc. IEEE 6th Int. 
+Conf. Signal Image Process. (ICSIP), Oct. 2021, pp. 33–39. 
+[30] M. S. A. B. Rosli, I. S. Isa, M. I. F. Maruzuki, S. N. Sulaiman, and I. Ahmad, 
+‘‘Underwater animal detection using YOLOV4,’’ in Proc. 11th IEEE Int. 
+Conf. Control Syst., Comput. Eng. (ICCSCE), Aug. 2021, pp. 158–163. 
+[31] X. Yue, Q. Wang, L. He, Y. Li, and D. Tang, ‘‘Research on tiny target 
+detection technology of fabric defects based on improved YOLO,’’ Appl. 
+Sci., vol. 12, no. 13, p. 6823, Jul. 2022. 
+[32] H. Yu and W. Chen, ‘‘Motion target detection and recognition based 
+on YOLOv4 algorithm,’’ J. Phys., Conf. Ser., vol. 2025, no. 1, 2021, 
+Art. no. 012053. 
+[33] K. O’Shea and R. Nash, ‘‘An introduction to convolutional neural net
+works,’’ 2015, arXiv:1511.08458. 
+[34] B. Achour, M. Belkadi, I. Filali, M. Laghrouche, and M. Lahdir, ‘‘Image 
+analysis for individual identification and feeding behaviour monitoring of 
+dairy cows based on convolutional neural networks (CNN),’’ Biosyst. Eng., 
+vol. 198, pp. 31–49, Oct. 2020. 
+[35] Y. Qiao, D. Su, H. Kong, S. Sukkarieh, S. Lomax, and C. Clark, ‘‘Individual 
+cattle identification using a deep learning based framework,’’ IFAC
+PapersOnLine, vol. 52, no. 30, pp. 318–323, 2019. 
+[36] Z. Weng, F. Meng, S. Liu, Y. Zhang, Z. Zheng, and C. Gong, ‘‘Cattle 
+face recognition based on a two-branch convolutional neural network,’’ 
+Comput. Electron. Agricult., vol. 196, May 2022, Art. no. 106871. 
+[37] Y. Qiao, D. Su, H. Kong, S. Sukkarieh, S. Lomax, and C. Clark, ‘‘BiLSTM
+based individual cattle identification for automated precision livestock 
+farming,’’ in Proc. IEEE 16th Int. Conf. Autom. Sci. Eng. (CASE), 
+Aug. 2020, pp. 967–972. 
+[38] S. Manoj, S. Rakshith, and V. Kanchana, ‘‘Identification of cattle breed 
+using the convolutional neural network,’’ in Proc. 3rd Int. Conf. Signal 
+Process. Commun. (ICPSC), May 2021, pp. 503–507. 
+[39] R. Bezen, Y. Edan, and I. Halachmi, ‘‘Computer vision system for 
+measuring individual cow feed intake using RGB-D camera and deep 
+learning algorithms,’’ Comput. Electron. Agricult., vol. 172, May 2020, 
+Art. no. 105345. 
+[40] Y. Qiao, C. Clark, S. Lomax, H. Kong, D. Su, and S. Sukkarieh, ‘‘Auto
+mated individual cattle identification using video data: A unified deep 
+learning architecture approach,’’ Frontiers Animal Sci., vol. 2, Nov. 2021, 
+Art. no. 759147. 
+[41] F. D. L. Weber, V. A. D. M. Weber, G. V. Menezes, A. D. S. Oliveira 
+Junior, D. A. Alves, M. V. M. de Oliveira, E. T. Matsubara, H. Pistori, and 
+U. G. P. D. Abreu, ‘‘Recognition of pantaneira cattle breed using computer 
+vision and convolutional neural networks,’’ Comput. Electron. Agricult., 
+vol. 175, Aug. 2020, Art. no. 105548. 
+[42] B. Xu, W. Wang, L. Guo, G. Chen, Y. Wang, W. Zhang, and Y. Li, 
+‘‘Evaluation of deep learning for automatic multi-view face detection in 
+cattle,’’ Agriculture, vol. 11, no. 11, p. 1062, Oct. 2021. 
+[43] F. de Lima Weber, V. A. de Moraes Weber, P. H. de Moraes, 
+E. T. Matsubara, D. M. B. Paiva, M. de Nadai Bonin Gomes, L. O. F. de 
+Oliveira, S. R. de Medeiros, and M. I. Cagnin, ‘‘Counting cattle in UAV 
+images using convolutional neural network,’’ Remote Sens. Appl., Soc. 
+Environ., vol. 29, Jan. 2023, Art. no. 100900. 
+[44] O. Guzhva, H. Ardö, M. Nilsson, A. Herlin, and L. Tufvesson, ‘‘Now 
+you see me: Convolutional neural network based tracker for dairy cows,’’ 
+Frontiers Robot. AI, vol. 5, p. 107, Sep. 2018. 
+[45] S. Chen, S. Wang, X. Zuo, and R. Yang, ‘‘Angus cattle recognition 
+using deep learning,’’ in Proc. 25th Int. Conf. Pattern Recognit. (ICPR), 
+Jan. 2021, pp. 4169–4175. 
+[46] M. E. Hossain, M. A. Kabir, L. Zheng, D. L. Swain, S. McGrath, and 
+J. Medway, ‘‘A systematic review of machine learning techniques for 
+cattle identification: Datasets, methods and future directions,’’ Artif. Intell. 
+Agricult., vol. 6, pp. 138–155, Jan. 2022. 
+[47] J. Xiao, G. Liu, K. Wang, and Y. Si, ‘‘Cow identification in free-stall barns 
+based on an improved Mask R-CNN and an SVM,’’ Comput. Electron. 
+Agricult., vol. 194, Mar. 2022, Art. no. 106738. 
+[48] Y. Qiao, M. Truman, and S. Sukkarieh, ‘‘Cattle segmentation and contour 
+extraction based on mask R-CNN for precision livestock farming,’’ Com
+put. Electron. Agricult., vol. 165, Oct. 2019, Art. no. 104958. 
+[49] R.-W. Bello, A. S. A. Mohamed, and A. Z. Talib, ‘‘Contour extraction 
+of individual cattle from an image using enhanced mask R-CNN instance 
+segmentation method,’’ IEEE Access, vol. 9, pp. 56984–57000, 2021. 
+[50] R.-W. Bello, A. S. A. Mohamed, and A. Z. Talib, ‘‘Enhanced mask R
+CNN for herd segmentation,’’ Int. J. Agricult. Biol. Eng., vol. 14, no. 3, 
+pp. 238–244, 2021. 
+[51] J. Salau and J. Krieter, ‘‘Instance segmentation with mask R-CNN applied 
+to loose-housed dairy cows in a multi-camera setting,’’ Animals, vol. 10, 
+no. 12, p. 2402, Dec. 2020. 
+[52] R. W. Bello, A. S. A. Mohamed, and A. Z. Talib, ‘‘Cow image segmentation 
+using Mask R-CNN integrated with Grabcut,’’ in Proc. Int. Conf. Emerg. 
+Technol. Intell. Syst., vol. 322, no. 2. Cham, Switzerland: Springer, 2022, 
+pp. 23–32. 
+[53] H. Li, G. Chen, and A. Pei, ‘‘Research on individual recognition of dairy 
+cows based on improved mask R-CNN,’’ J. South China Agricult. Univ., 
+vol. 41, no. 6, pp. 161–168, 2020. 
+[54] M. S. Mahmud, A. Zahid, A. K. Das, M. Muzammil, and M. U. Khan, 
+‘‘A systematic literature review on deep learning applications for preci
+sion cattle farming,’’ Comput. Electron. Agricult., vol. 187, Aug. 2021, 
+Art. no. 106313. 
+[55] C. R. Conrady, Ş. Er, C. G. Attwood, L. A. Roberson, and L. de Vos, 
+‘‘Automated detection and classification of southern African Roman 
+seabream using mask R-CNN,’’ Ecolog. Informat., vol. 69, Jul. 2022, 
+Art. no. 101593. 
+[56] J. Xu, Q. Wu, J. Zhang, and A. Tait, ‘‘Automatic sheep behaviour anal
+ysis using mask R-CNN,’’ in Proc. Digit. Image Comput., Techn. Appl. 
+(DICTA), Nov. 2021, pp. 1–6. 
+[57] Y. Dai, Y. Liu, and S. Zhang, ‘‘Mask R-CNN-based cat class recogni
+tion and segmentation,’’ J. Phys., Conf. Ser., vol. 1966, no. 1, Jul. 2021, 
+Art. no. 012010. 
+[58] N. Sakamoto, H. Kakeno, N. Ozaki, Y. Miyazaki, K. Kobayashi, and 
+T. Murata, ‘‘Marker-less tracking system for multiple mice using mask R
+CNN,’’ Frontiers Behav. Neurosci., vol. 16, Jan. 2023, Art. no. 1086242.
